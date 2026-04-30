@@ -59,6 +59,9 @@ The project highlights practical SQL concepts used in real-world business enviro
 
 # UPI Transaction Analysis Dashboard
 
+
+
+
 ## Project Overview
 
 The **UPI Transaction Analysis Dashboard** is an interactive Power BI dashboard developed to analyze UPI transaction data and generate meaningful business insights. The dashboard provides a complete overview of transaction performance, fraud detection, failed transactions, sender state analysis, transaction types, merchant categories, and receiver bank performance.
